@@ -13,7 +13,7 @@ Je conçois des projets de données et d'IA de bout en bout : collecte, traiteme
 | [**ImmoVision 360**](https://github.com/mlakhmamra-ctrl/ImmoVision360) | Airbnb et gentrification à l'Élysée (Paris) : des données brutes au rapport | Python, PostgreSQL, Data Lake, ETL |
 | [**HospiPlan**](https://github.com/mlakhmamra-ctrl/hospiplan_al-amal) | Planning des gardes hospitalières, optimisé par algorithme génétique. [Démo](https://hospiplan.vercel.app) | Django, React, PostgreSQL, Docker |
 | [**RoomBook**](https://github.com/mlakhmamra-ctrl/roombook) | SaaS de réservation de salles. *En équipe avec Ismail Moussaoui et Fatima Ezzahra Ait Bouchoar.* | Azure, Python, React, PostgreSQL |
-| [**SkillUp AI**](https://github.com/mlakhmamra-ctrl/projet-skillup-ai) | Plateforme d'orientation à partir des compétences | Flask, Python |
+
 
 ## Travaux pratiques
 
